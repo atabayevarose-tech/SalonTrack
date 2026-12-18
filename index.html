@@ -99,6 +99,39 @@ const supabaseClient = window.supabase.createClient(
     SUPABASE_ANON_KEY
 );
 </script>
+
     
+<section id="account-section">
+    <h2>Customer Account</h2>
+
+    <div id="register-form">
+        <h3>Create an Account</h3>
+
+        <input type="text" id="full-name" placeholder="Full Name" required>
+
+        <input type="tel" id="phone" placeholder="Contact Number" required>
+
+        <input type="email" id="register-email" placeholder="Email Address" required>
+
+        <input type="password" id="register-password" placeholder="Password" required>
+
+        <button onclick="registerCustomer()">Register</button>
+    </div>
+
+    <hr>
+
+    <div id="login-form">
+        <h3>Customer Login</h3>
+
+        <input type="email" id="login-email" placeholder="Email Address" required>
+
+        <input type="password" id="login-password" placeholder="Password" required>
+
+        <button onclick="loginCustomer()">Log In</button>
+    </div>
+
+    <p id="account-message"></p>
+</section>
+
 </body>
 </html>
