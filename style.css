@@ -1,58 +1,213 @@
 
+/* =================================
+   MIRANGCURL SALON
+   Luxury Feminine Theme
+================================= */
+
+:root {
+    --pink: #F8DDE5;
+    --pastel: #F4C8D5;
+    --beige: #F3E7D8;
+    --white: #FFFFFF;
+    --brown: #795548;
+    --black: #242020;
+    --gold: #C6A15B;
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background-color: #fff9f4;
-    color: #49332f;
+html {
+    scroll-behavior: smooth;
 }
 
+body {
+    font-family: 'Georgia', serif;
+    background: var(--white);
+    color: var(--brown);
+    line-height: 1.7;
+}
+
+/* HEADER */
+
 header {
-    background-color: #f4e5e1;
-    padding: 25px;
-    text-align: center;
+    background: var(--beige);
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 2px solid var(--gold);
 }
 
 header h2 {
-    color: #8a6258;
+    color: var(--brown);
     letter-spacing: 3px;
+    font-size: 24px;
 }
 
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--black);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+/* HOME */
+
 .hero {
-    background-color: #e8c9b8;
+    background: linear-gradient(
+        135deg,
+        var(--pink),
+        var(--beige)
+    );
     text-align: center;
-    padding: 100px 20px;
+    padding: 120px 20px;
 }
 
 .hero h1 {
-    font-size: 35px;
+    font-size: 42px;
+    color: var(--brown);
     margin-bottom: 15px;
 }
 
 .hero p {
+    font-size: 18px;
+    color: var(--black);
+    margin-bottom: 30px;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    background: var(--brown);
+    color: var(--white);
+    padding: 13px 30px;
+    border: 1px solid var(--gold);
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--black);
+}
+
+/* SECTIONS */
+
+section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: var(--brown);
+    font-size: 30px;
     margin-bottom: 25px;
 }
 
-.btn {
-    background-color: #8a6258;
-    color: white;
-    padding: 12px 25px;
-    text-decoration: none;
-    border-radius: 25px;
+#about {
+    background: var(--white);
 }
 
-section {
-    padding: 50px 20px;
-    text-align: center;
+#about p {
+    max-width: 750px;
+    margin: auto;
 }
+
+/* SERVICES */
+
+#services {
+    background: var(--beige);
+}
+
+.service {
+    display: inline-block;
+    background: var(--white);
+    width: 260px;
+    padding: 30px 20px;
+    margin: 12px;
+    border-radius: 15px;
+    border: 1px solid var(--gold);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.service:hover {
+    transform: translateY(-5px);
+}
+
+.service h3 {
+    color: var(--brown);
+    margin-bottom: 12px;
+}
+
+/* GALLERY */
+
+#gallery {
+    background: var(--pink);
+}
+
+/* CONTACT */
+
+#contact {
+    background: var(--white);
+}
+
+/* FOOTER */
 
 footer {
-    background-color: #49332f;
-    color: white;
-    padding: 20px;
+    background: var(--black);
+    color: var(--beige);
+    padding: 30px 20px;
     text-align: center;
+    border-top: 3px solid var(--gold);
 }
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 85px 20px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 55px 20px;
+    }
+
+    .service {
+        width: 100%;
+        max-width: 350px;
+        margin: 12px auto;
+    }
+                    }
